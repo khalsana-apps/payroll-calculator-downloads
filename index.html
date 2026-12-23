@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خلصانة | برامج ديسكتوب وأندرويد بسعر على قدّك</title>
+<meta name="description" content="خلصانة: برامج مصرية سهلة وبسعر على قدّ الإيد. جرّب حاسبة التأمينات والمرتبات مجاناً: بتحسب صافي المرتب والتأمينات والضريبة وتكلفة المنشأة بقواعد القوانين المصرية، من غير إنترنت.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="خلصانة | حاسبة التأمينات والمرتبات">
+<meta property="og:description" content="احسب صافي المرتب والتأمينات والضريبة وتكلفة المنشأة بقواعد القوانين المصرية، من غير إنترنت.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%230F2A44'/><path d='M29 52L44 67L74 35' stroke='%2312B886' stroke-width='11' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "حاسبة التأمينات والمرتبات",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Android 8.0+",
+  "softwareVersion": "1.0.0",
+  "inLanguage": "ar",
+  "downloadUrl": "https://github.com/khalsana-apps/payroll-calculator-downloads/releases/download/v1.0.0/PayrollCalculator-v1.0.0.apk",
+  "author": { "@type": "Organization", "name": "خلصانة" }
+}
+</script>
+<style>
+:root{--navy:#0F2A44;--green:#12B886;--bg:#f6f8fa;--card:#fff;--text:#14212e;--muted:#5b6b7a;--line:#e3e8ee}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1824;--card:#112437;--text:#eaf1f7;--muted:#9fb0c0;--line:#1f3850}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Cairo,Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff;text-align:center;padding:56px 0 64px}
+.logo{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:28px;margin-bottom:28px}
+h1{font-size:clamp(30px,6vw,48px);font-weight:800;margin:0 0 12px;line-height:1.3}
+header p{font-size:19px;color:#c9d6e2;margin:0 auto 28px;max-width:560px}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:800;padding:14px 30px;border-radius:12px;font-size:18px;border:0}
+.btn.alt{background:transparent;border:2px solid #fff;margin-inline-start:10px}
+.btn.wa{background:#25D366}
+section{padding:56px 0}
+h2{font-size:30px;font-weight:800;margin:0 0 8px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 0 32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ic{font-size:30px;margin-bottom:6px}
+.prices{max-width:640px;margin:0 auto}
+.price{font-size:34px;font-weight:800;color:var(--green)}
+.price small{font-size:15px;color:var(--muted);font-weight:400}
+ul{padding-inline-start:20px;margin:10px 0 0;color:var(--muted)}
+.soon{opacity:.85;border-style:dashed}
+.tag{display:inline-block;background:var(--green);color:#fff;border-radius:99px;padding:2px 12px;font-size:13px;font-weight:600}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+.cta{background:var(--navy);color:#fff;text-align:center;border-radius:20px;padding:40px 20px}
+.cta p{color:#c9d6e2}
+footer{text-align:center;color:var(--muted);padding:30px 0;font-size:14px}
+.wa-fab{position:fixed;bottom:18px;left:18px;background:#25D366;color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+
+/* إضافات جديدة بنفس ألوان وخطوط الصفحة */
+.meta{text-align:center;color:var(--muted);font-size:14px;margin:12px 0 0}
+.example{display:grid;gap:24px;grid-template-columns:1fr 1fr;align-items:start;margin-top:36px}
+@media(max-width:760px){.example{grid-template-columns:1fr}}
+.slip h3{font-size:19px;margin:0 0 2px}
+.slip .note{color:var(--muted);font-size:14px;margin:0 0 12px}
+.slip .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.slip .row span:last-child{font-weight:600}
+.slip .net{border-bottom:0;border-top:2px solid var(--text);margin-top:6px;padding-top:12px;font-size:20px;font-weight:800}
+.slip .net span:last-child{color:var(--green);font-weight:800}
+.slip .cost{margin-top:10px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between}
+.list-plain{list-style:none;padding:0;margin:0}
+.list-plain li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+.list-plain li:last-child{border-bottom:0}
+.list-plain strong{display:block;color:var(--text);font-size:16px}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:2.4rem 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+ol.steps li:last-child{border-bottom:0}
+ol.steps li::before{content:counter(s);font-weight:800;font-size:22px;color:var(--green);line-height:1.5}
+ol.steps strong{display:block;color:var(--text);font-size:16px}
+.hash code{display:block;direction:ltr;text-align:left;font-family:Consolas,"Courier New",monospace;font-size:13px;word-break:break-all;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;margin:10px 0}
+.hash button{font:inherit;font-size:14px;font-weight:600;padding:6px 16px;border-radius:8px;border:1px solid var(--green);background:transparent;color:var(--text);cursor:pointer}
+.hash p{margin:8px 0 0}
+.hash a{color:var(--green)}
+.install{max-width:760px;margin:0 auto}
+.install .card+.card{margin-top:16px}
+.who p{text-align:center;max-width:620px;margin:0 auto}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin-top:14px}
+.links a{color:var(--green);font-weight:600}
+.disclaimer{max-width:680px;margin:14px auto 0}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">
+      <svg width="44" height="44" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="44" stroke="#fff" stroke-width="7"/><path d="M29 52L44 67L74 35" stroke="#12B886" stroke-width="11"/></svg>
+      خلصانة
+    </div>
+    <h1>خلصانة.. وإنت مرتاح</h1>
+    <p>برامج ديسكتوب وأندرويد مصرية، سهلة وبسعر على قدّ الإيد.</p>
+    <a class="btn" href="#payroll">جرّب حاسبة المرتبات</a>
+    <a class="btn alt" href="#faq">أسئلة شائعة</a>
+  </div>
+</header>
+
+<main>
+<section id="payroll">
+  <div class="wrap">
+    <h2>حاسبة التأمينات والمرتبات</h2>
+    <p class="sub">تطبيق أندرويد بيحسب المرتبات والتأمينات بدل الورقة والقلم، بقواعد القوانين المصرية.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🧮</div><h3>حساب سريع</h3><p>اكتب الأجر، وشوف التأمينات والضريبة وصافي المرتب وتكلفة الشركة في ثواني.</p></div>
+      <div class="card"><div class="ic">📊</div><h3>رفع من Excel</h3><p>ارفع بيانات الموظفين مرة واحدة بدل ما تكتبهم واحد واحد، وخد جدول بصافي كل موظف وإجماليات الشركة.</p></div>
+      <div class="card"><div class="ic">📴</div><h3>من غير إنترنت</h3><p>الحساب وكشف Excel بيشتغلوا على موبايلك من غير نت.</p></div>
+      <div class="card"><div class="ic">🔒</div><h3>بياناتك معاك</h3><p>مرتبات موظفينك مبتتبعتش لأي سيرفر، وبتفضل على جهازك.</p></div>
+      <div class="card"><div class="ic">🆓</div><h3>نسخة مجانية</h3><p>جرّبه مجاناً دائماً مع حتى 10 موظفين، واشترك لما تحتاج أكتر.</p></div>
+      <div class="card"><div class="ic">🔑</div><h3>تفعيل بكود</h3><p>تفعّل النسخة الكاملة بكود ترخيص من واتساب.</p></div>
+    </div>
+
+    <div class="example">
+      <div class="card slip" aria-label="مثال على نتيجة الحساب">
+        <h3>مثال: قسيمة راتب</h3>
+        <p class="note">ديسمبر 2026، عمالة منتظمة، أجر شامل 10,000 ج.م</p>
+        <div class="row"><span>الأجر الشامل</span><span><bdi>10,000.00</bdi> ج.م</span></div>
+        <div class="row"><span>التأمينات (حصة العامل 11%)</span><span><bdi>1,100.00</bdi> ج.م</span></div>
+        <div class="row"><span>ضريبة المرتبات</span><span><bdi>592.50</bdi> ج.م</span></div>
+        <div class="row"><span>صندوق تكريم الشهداء</span><span><bdi>5.00</bdi> ج.م</span></div>
+        <div class="row net"><span>صافي المرتب</span><span><bdi>8,302.50</bdi> ج.م</span></div>
+        <div class="cost"><span>تكلفة الشركة</span><span><bdi>11,875.00</bdi> ج.م</span></div>
+      </div>
+      <div class="card">
+        <h3>بيحسب إيه بالظبط؟</h3>
+        <ul class="list-plain">
+          <li><strong>التأمينات الاجتماعية</strong>حصة العامل وصاحب العمل، وحدّا أجر الاشتراك الأدنى والأقصى لكل سنة (القانون 148 لسنة 2019).</li>
+          <li><strong>ضريبة المرتبات</strong>الإعفاء الشخصي والشرائح (القانون 7 لسنة 2024)، وزيادة الإعفاء لذوي الإعاقة.</li>
+          <li><strong>كل شهر بقواعده</strong>التطبيق بيحسب كل شهر بالقواعد اللي كانت سارية فيه، فتقدر ترجع لشهور قديمة.</li>
+          <li><strong>مقارنة بين شهرين</strong>شوف أثر تغيّر القوانين على نفس المرتب، زي ديسمبر 2026 وبعده يناير 2027.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:28px"><a class="btn" href="https://github.com/khalsana-apps/payroll-calculator-downloads/releases/download/v1.0.0/PayrollCalculator-v1.0.0.apk" id="dl" download>حمّل التطبيق</a></p>
+    <p class="meta">الإصدار 1.0.0 · حجمه حوالي 6 ميجا · بيشتغل على أندرويد 8.0 فأحدث</p>
+  </div>
+</section>
+
+<section id="prices" style="padding-top:0">
+  <div class="wrap">
+    <h2>الأسعار</h2>
+    <p class="sub">بسيطة وواضحة.</p>
+    <div class="grid prices">
+      <div class="card"><h3>المجانية</h3><div class="price">0 <small>جنيه</small></div><ul><li>حتى 10 موظفين في رفع Excel</li><li>كل أدوات الحساب الأساسية</li></ul></div>
+      <div class="card"><h3>الكاملة</h3><div class="price">199 <small>جنيه / سنة</small></div><ul><li>حتى 500 موظف في رفع Excel</li><li>قسيمة المرتب PDF</li><li>ملف الموظفين</li><li>التسوية الضريبية</li><li>مقارنة السيناريوهات</li><li>تحديثات السنة</li><li>دعم على واتساب</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="install" style="padding-top:0">
+  <div class="wrap install">
+    <h2>إزاي تنزّل التطبيق وتثبّته</h2>
+    <p class="sub">من غير Google Play وبدون حساب.</p>
+    <div class="card">
+      <ol class="steps">
+        <li><div><strong>نزّل الملف</strong>اضغط زر "حمّل التطبيق" من الصفحة دي، من موبايلك مباشرة.</div></li>
+        <li><div><strong>اسمح بالتثبيت من المتصفح</strong>لو الموبايل طلب كده، فعّل "السماح بالتثبيت من هذا المصدر" للمتصفح أو لمدير الملفات اللي فتحت منه الملف.</div></li>
+        <li><div><strong>ثبّت وافتح</strong>ممكن يظهرلك تحذير من Google Play Protect لأن التطبيق مش على المتجر. اتأكد إنك نزّلته من الصفحة دي، وقارن البصمة اللي تحت، وبعدين كمّل التثبيت.</div></li>
+        <li><div><strong>لو عايز النسخة الكاملة</strong>افتح شاشة الترخيص (أيقونة المفتاح)، وانسخ كود الجهاز وابعته لنا على واتساب، وبعدين الصق الكود اللي هنبعته لك.</div></li>
+      </ol>
+    </div>
+    <div class="card hash">
+      <h3>بصمة الملف (SHA-256) للإصدار 1.0.0</h3>
+      <code id="sha">1d4d95de07c8c0e1f261b816293908c14c9a0efcf3cd8e10805f9137320cae90</code>
+      <button type="button" id="copy-sha">انسخ البصمة</button>
+      <p>للتأكد على ويندوز: افتح CMD في فولدر التنزيل ونفّذ <bdi>certutil -hashfile PayrollCalculator-v1.0.0.apk SHA256</bdi> وقارن الناتج بالبصمة. لو اختلفت، متثبّتش الملف.</p>
+      <p><a href="https://github.com/khalsana-apps/payroll-calculator-downloads/releases/tag/v1.0.0">صفحة الإصدار على GitHub</a></p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>جاي قريب</h2>
+    <p class="sub">برامج تانية في الطريق.</p>
+    <div class="grid">
+      <div class="card soon"><span class="tag">قريباً</span><h3>نظام التقسيط المرن (ديسكتوب)</h3><p>إدارة الأقساط والعملاء والمتأخرات بسهولة.</p></div>
+      <div class="card soon"><span class="tag">قريباً</span><h3>تطبيق إدارة المستندات (أندرويد)</h3><p>نظّم مستنداتك وورقك المهم، وارجعله في ثواني.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap" style="max-width:720px">
+    <h2>أسئلة شائعة</h2>
+    <p class="sub">&nbsp;</p>
+    <details><summary>هل التطبيق موجود على Google Play؟</summary><p>لأ، بنوزّعه مباشرة من الموقع. هتنزّل ملف التثبيت وتسمح بالتثبيت من مصدر خارجي في إعدادات موبايلك.</p></details>
+    <details><summary>ليه بيظهر تحذير وأنا بثبّت؟</summary><p>لأن التطبيق بيتوزّع من خارج متجر Google Play. اتأكد إنك نزّلته من الصفحة دي، وقارن بصمة الملف بالبصمة المكتوبة فوق، وبعدين كمّل التثبيت.</p></details>
+    <details><summary>إزاي أفعّل النسخة الكاملة؟</summary><p>كلّمنا على واتساب وابعت كود الجهاز اللي في شاشة الترخيص، وهنبعتلك كود ترخيص مربوط بجهازك تدخله في التطبيق.</p></details>
+    <details><summary>محتاج إنترنت؟</summary><p>لأ. الحساب وكشف Excel بيشتغلوا من غير إنترنت.</p></details>
+    <details><summary>إزاي أحدّث التطبيق؟</summary><p>نزّل الإصدار الأحدث من الصفحة دي وثبّته فوق القديم، وبياناتك المحفوظة هتفضل زي ما هي.</p></details>
+    <details><summary>النتائج رسمية؟</summary><p>لأ، التطبيق أداة استرشادية، ومبيغنيش عن مراجعة الهيئة القومية للتأمين الاجتماعي ومصلحة الضرائب أو المحاسب.</p></details>
+    <details><summary>لو واجهتني مشكلة؟</summary><p>ابعتلنا على واتساب أو على khalsana.apps@gmail.com وهنرد عليك.</p></details>
+  </div>
+</section>
+
+<section class="who" style="padding-top:0">
+  <div class="wrap">
+    <h2>مين ورا البرنامج؟</h2>
+    <p class="sub">&nbsp;</p>
+    <p>سيد بدوي، مدير الموارد البشرية والشؤون الإدارية في الإسكندرية، وخبرة أكتر من 20 سنة في الموارد البشرية والمرتبات والتأمينات، وبيطوّر تطبيقات أعمال عربية.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h2>عندك سؤال أو عايز تجرب التطبيق؟</h2>
+      <p>كلّمنا على واتساب ونرد عليك.</p>
+      <a class="btn wa" href="https://wa.me/201212148380" id="wa">ابعتلنا على واتساب</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://wa.me/201212148380" id="wa3">واتساب</a>
+      <a href="https://www.linkedin.com/in/sayedbadawy/" target="_blank" rel="noopener">لينكدإن</a>
+      <a href="https://www.facebook.com/khalsana.apps/" target="_blank" rel="noopener">فيسبوك</a>
+    </div>
+    <p class="disclaimer">النتائج والحسابات في التطبيق استرشادية فقط، ومبتغنيش عن مراجعة الهيئة القومية للتأمين الاجتماعي ومصلحة الضرائب المصرية أو مستشار قانوني أو محاسب.</p>
+    <p>© 2026 خلصانة | Khalsana · <a href="mailto:khalsana.apps@gmail.com" style="color:inherit">khalsana.apps@gmail.com</a></p>
+  </div>
+</footer>
+
+<a class="wa-fab" href="https://wa.me/201212148380" id="wa2">واتساب</a>
+
+<script>
+(function () {
+  var number = "201212148380";
+  var text = "مرحباً، عندي استفسار عن تطبيق حاسبة التأمينات والمرتبات.";
+  ["wa", "wa2", "wa3"].forEach(function (id) {
+    var a = document.getElementById(id);
+    if (a) { a.href = "https://wa.me/" + number + "?text=" + encodeURIComponent(text); a.target = "_blank"; a.rel = "noopener"; }
+  });
+  var btn = document.getElementById("copy-sha"), sha = document.getElementById("sha");
+  if (btn && sha) {
+    btn.addEventListener("click", function () {
+      var done = function () { btn.textContent = "اتنسخت"; setTimeout(function () { btn.textContent = "انسخ البصمة"; }, 2000); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(sha.textContent.trim()).then(done, function () { window.getSelection().selectAllChildren(sha); });
+      } else { window.getSelection().selectAllChildren(sha); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
